@@ -1,0 +1,103 @@
+# R / RStudio state
+.Rprofile
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+renv/
+renv.lock
+
+# Local Python/conda environments
+.conda/
+
+# Jupyter state
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Private/source data and caches
+*.rdata
+*.RData
+*.rds
+*.h5
+*.hdf5
+*.loom
+*.mtx
+*.mtx.gz
+*.tsv.gz
+*.txt.gz
+*_series_matrix.txt
+*_series_matrix.txt.gz
+GSE*_RAW/
+GSE*_raw/
+raw/
+raw_data/
+source_data/
+private_data/
+cache/
+caches/
+tmp/
+temp/
+
+# Project-specific private/raw files
+geodatasets 1.rdata
+fast_perm_required_objects.rds
+validation_outputs/network_and_geneset_cache.rds
+validation_outputs/*
+!validation_outputs/.gitkeep
+validation_outputs/06_GSE19182_sample_info.csv
+validation_outputs/06_GSE19182_all_fgsea_results.csv
+validation_outputs/06_GSE19182_all_limma_results.csv
+validation_outputs/06_GSE19182_ground_truth_labels.csv
+omnipathr-log/
+
+# Older exploratory notebooks not needed for the public report
+4_*.ipynb
+!4_28.ipynb
+5_19.ipynb
+analysis.ipynb
+data.ipynb
+final*.ipynb
+handson.ipynb
+
+# Legacy derived outputs not needed by 5_20.ipynb
+All_Datasets_GSEA_Results.csv
+Dual_Smoothing_Comparison_Results.csv
+Evidence_2_GSEA_Comparison.csv
+Final_Master_Results_All_Datasets.csv
+Final_Master_Results_FairComparison.csv
+Final_Master_Results.csv
+Final_Stratified_Output.csv
+Final_Stratified_Output_WTCS.csv
+Global_Algorithm_Showdown_All_Datasets.csv
+Igraph_Matrix_Dual_Strategy_Results.csv
+Master_GSEA_Stratified.csv
+Mentor_WTCS_Only_Output.csv
+Mixed_Pathways_List.csv
+OmniPath_Signed_Interactions_All.csv
+Pathway_Regulatory_Stats.csv
+SignatureSearch_CMAP_Output.csv
+SignatureSearch_Official_Output.csv
+SIGNOR_Signed_Interactions.csv
+Sign_Flipping_GSEA_Comparison.csv
+Smoothed_Dual_Strategy_Results.csv
+Smoothed_Tstat_NetworkOnly_Results.csv
+Strict_Network_Smoothing_Results.csv
+Summary_Hits_Per_Dataset.csv
+Top_Discoveries_Modified_vs_Standard.csv
+Algorithm_Benchmarking_Plot.png
+Evidence_1_Signal_Collapse.pdf
+Sign_Flipping_Benchmarking_Plot.png
+Sign_Flipping_Improvement_Plot.png
+UpSet_Plots_by_Dataset.pdf
+drosphila_example_de.csv
+advisor_validation_summary/
+GSE19182_cytokine_benchmark/
+method_validation_outputs/
+step2_permutation_null_benchmark/
+ultra_fast_GSE69683_permutation/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
